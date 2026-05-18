@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SapaceArt</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">SpaceArt</div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Brands</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About Us</a></li>
+                </ul>
+            </nav>
+            <button class="contact-button" id="openContactModal">Contact Us</button>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text-area">
+                <h1>SPACE <br> REIMAGINED</h1>
+                <p>Creating thoughtful, inspiring spaces that reflect your personality and elevate your lifestyle</p>
+                <div class="hero-actions">
+                    <button class="btn-primary">Start Innovation</button>
+                    <div class="view-demo">
+                        <div class="play-icon"></div>
+                        <span>View Demo</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-area">
+                </div>
+        </div>
+    </main>
+
+    <section class="bottom-section">
+        <div class="container bottom-content">
+            <div class="left-box">
+                <p>Crafting personalized spaces that marry style, sophistication, and practicality</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="number">25+</span>
+                        <span class="label">Modern Shop</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">256+</span>
+                        <span class="label">Project Done</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">450+</span>
+                        <span class="label">Product Available</span>
+                    </div>
+                </div>
+            </div>
+            <div class="right-boxes">
+                <div class="right-box-top">
+                    </div>
+                <div class="right-box-bottom green-box">
+                    <span class="number">500k+</span>
+                    <span class="label">Design style</span>
+                    <p>Helping you live beautifully by designing interiors that are as unique as you are</p>
+                </div>
+                <div class="right-box-bottom arch-box">
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="contactModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-button" id="closeContactModal">&times;</span>
+            <h2>Get in touch with us</h2>
+            <p class="contact-subtitle">We're ready to start your next innovative space project.</p>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number (Optional)">
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary submit-button">Send Message</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

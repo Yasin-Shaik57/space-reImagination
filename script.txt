@@ -1,0 +1,40 @@
+// Get all necessary elements by their ID
+const modal = document.getElementById("contactModal");
+const openBtn = document.getElementById("openContactModal");
+const closeBtn = document.getElementById("closeContactModal");
+
+// Function to open the modal
+function openModal() {
+    // Make the modal visible
+    modal.style.display = "flex"; 
+    // Prevent the background from scrolling
+    document.body.style.overflow = "hidden"; 
+}
+
+// Function to close the modal
+function closeModal() {
+    // Hide the modal
+    modal.style.display = "none";
+    // Re-enable background scrolling
+    document.body.style.overflow = "auto"; 
+}
+
+// 1. Event Listener: Click the Navbar button to open
+openBtn.addEventListener("click", openModal);
+
+// 2. Event Listener: Click the 'X' button to close
+closeBtn.addEventListener("click", closeModal);
+
+// 3. Event Listener: Click outside the modal content to close (on the dark background)
+window.addEventListener("click", function(event) {
+    if (event.target === modal) {
+        closeModal();
+    }
+});
+
+// 4. Optional: Close on Escape key press
+document.addEventListener('keydown', function(event) {
+    if (event.key === "Escape" && modal.style.display === "flex") {
+        closeModal();
+    }
+});
